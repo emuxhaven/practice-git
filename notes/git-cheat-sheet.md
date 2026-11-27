@@ -9,3 +9,11 @@
 8. git commit -m "message" — save a snapshot
 9. git log --oneline — one line per commit
 10. git branch -m main — rename the branch
+11. git branch — list branches
+12. git switch -c feature — create and switch to a branch
+13. git switch main — switch branches
+14. git log --graph --oneline — history as a graph
+15. git merge feature — merge a branch into the current one
+16. git diff — show unstaged changes
+17. git restore <file> — discard unstaged changes
+18. git reset --soft HEAD~1 — undo the last commit, keep changes staged
