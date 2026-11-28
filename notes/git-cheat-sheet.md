@@ -17,3 +17,11 @@
 16. git diff — show unstaged changes
 17. git restore <file> — discard unstaged changes
 18. git reset --soft HEAD~1 — undo the last commit, keep changes staged
+19. git branch -d <branch> — delete a merged branch
+20. git stash — park uncommitted changes
+21. git stash list — list parked changes
+22. git stash pop — bring the parked change back
+23. git tag v0.1 — mark a commit with a version name
+24. git tag — list tags
+25. git log --oneline --decorate — show branches and tags in the log
+26. git clone <source> <folder> — copy a repo
