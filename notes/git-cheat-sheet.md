@@ -25,3 +25,6 @@
 24. git tag — list tags
 25. git log --oneline --decorate — show branches and tags in the log
 26. git clone <source> <folder> — copy a repo
+27. git remote add origin <url> — link the local repo to GitHub
+28. git remote -v — show the remote address
+29. git push -u origin main — push and set the tracking link
