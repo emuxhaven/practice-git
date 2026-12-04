@@ -28,3 +28,5 @@
 27. git remote add origin <url> — link the local repo to GitHub
 28. git remote -v — show the remote address
 29. git push -u origin main — push and set the tracking link
+30. git pull — fetch and fast-forward main with the merged PR
+31. git push -u origin <branch> — push a new branch and set its tracking
