@@ -30,3 +30,6 @@
 29. git push -u origin main — push and set the tracking link
 30. git pull — fetch and fast-forward main with the merged PR
 31. git push -u origin <branch> — push a new branch and set its tracking
+32. git clone https://github.com/<user>/<repo>.git <folder> — clone a repo from GitHub
+33. rm -rf <folder> — delete a whole folder tree, no undo
+34. git log --oneline | nl — numbered commit list
